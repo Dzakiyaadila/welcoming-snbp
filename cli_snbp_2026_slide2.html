@@ -1,0 +1,93 @@
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
+  .cli-wrap2 {
+    background: #0d1117;
+    border-radius: 10px;
+    overflow: hidden;
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+    max-width: 560px;
+    margin: 1.5rem auto;
+    border: 1px solid #30363d;
+  }
+  .cli-titlebar2 {
+    background: #161b22;
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-bottom: 1px solid #30363d;
+  }
+  .dot2 { width: 12px; height: 12px; border-radius: 50%; }
+  .dot-r { background: #ff5f57; }
+  .dot-y { background: #febc2e; }
+  .dot-g { background: #28c840; }
+  .cli-fn { color: #8b949e; font-size: 12px; margin-left: 8px; }
+  .cli-body2 { padding: 22px 24px 20px; }
+  .main-msg {
+    color: #3fb950;
+    font-size: 15px;
+    line-height: 1.85;
+    margin-bottom: 20px;
+  }
+  .main-msg .tag { color: #8b949e; font-size: 13px; }
+  .main-msg .em { color: #e6edf3; font-weight: 700; }
+  .div-line {
+    border: none;
+    border-top: 1px dashed #21262d;
+    margin: 16px 0;
+  }
+  .contact-block {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .contact-left { color: #8b949e; font-size: 12px; line-height: 1.8; }
+  .contact-right { text-align: right; color: #3fb950; font-size: 12px; line-height: 1.8; }
+  .syslog {
+    color: #21262d;
+    font-size: 11px;
+    margin-top: 18px;
+    border-top: 1px solid #161b22;
+    padding-top: 10px;
+    color: #3d444d;
+    line-height: 1.7;
+  }
+</style>
+
+<div class="cli-wrap2">
+  <div class="cli-titlebar2">
+    <div class="dot2 dot-r"></div>
+    <div class="dot2 dot-y"></div>
+    <div class="dot2 dot-g"></div>
+    <span class="cli-fn">welcome_trpl.sh</span>
+  </div>
+  <div class="cli-body2">
+    <div class="main-msg">
+      <span class="tag">// output:</span><br>
+      <span class="em">Selected by system.</span><br>
+      Out of thousands,<br>
+      you made it here.<br><br>
+      <span class="em">Welcome to TRPL UGM.</span>
+    </div>
+
+    <hr class="div-line">
+
+    <div class="contact-block">
+      <div class="contact-left">
+        <span style="color:#3d444d">contact:</span><br>
+        08xx-xxxx-xxxx<br>
+        08xx-xxxx-xxxx
+      </div>
+      <div class="contact-right">
+        &nbsp;
+      </div>
+    </div>
+
+    <div class="syslog">
+      // system log :: TRPL admission protocol<br>
+      [2026-03-31] process complete &gt; new_member_added :: status OK<br>
+      [INFO] welcome sequence executed successfully.
+    </div>
+  </div>
+</div>
